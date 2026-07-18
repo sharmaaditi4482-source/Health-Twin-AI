@@ -68,8 +68,8 @@ HealthTwin closes that gap with a profile-aware AI safety net that speaks the pa
 
 ### 1. Clone & Navigate
 ```bash
-git clone https://github.com/teja739/HealthTwin-Guardian-AI-teja.git
-cd HealthTwin-Guardian-AI-teja
+git clone https://github.com/sharmaaditi4482-source/Health-Twin-AI.git
+cd Health-Twin-AI
 ```
 
 ### 2. Install Dependencies
