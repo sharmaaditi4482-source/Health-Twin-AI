@@ -96,11 +96,8 @@ CLERK_SECRET_KEY=your_clerk_secret_key
 ```
 
 ### 4. Live URL
-```bash
 
-```
 https://health-twin-guardian-ai-teja.vercel.app/
----
 
 ## 🔮 Future Roadmap
 
