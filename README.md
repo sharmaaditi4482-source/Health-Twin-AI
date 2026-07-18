@@ -95,13 +95,11 @@ NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=your_clerk_publishable_key
 CLERK_SECRET_KEY=your_clerk_secret_key
 ```
 
-### 4. Start the Application
+### 4. Live URL
 ```bash
-npm run dev
+
 ```
-
-Open **[http://localhost:3000](http://localhost:3000)** in your browser. 🎉
-
+https://health-twin-guardian-ai-teja.vercel.app/
 ---
 
 ## 🔮 Future Roadmap
