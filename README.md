@@ -49,8 +49,29 @@ HealthTwin closes that gap with a profile-aware AI safety net that speaks the pa
 - **Voice Input (Speech-to-Text)** — high-speed transcription via **Groq Whisper API** (`whisper-large-v3-turbo`), captured directly from the browser.
 - **Premium Voice Output (Text-to-Speech)** — AI responses and regional translations are spoken back in ultra-realistic human voice using **OpenAI TTS** (`tts-1`, `shimmer` voice) — built for elderly and low-literacy users.
 
----
+### 4. 🩺 AI Symptom Analyzer & Smart Appointments
+- **Plain-Language Triage** — describe symptoms in everyday language; Gemini analyzes severity and urgency.
+- **Specialist Recommendation** — automatically suggests the right type of specialist for the reported symptoms.
+- **One-Click Booking** — books an AI-recommended appointment at the nearest capable hospital in a single tap.
 
+### 5. 🆘 Emergency SOS + Digital Health Card
+- **One-Tap SOS** — a single tap triggers Gemini-generated first-aid steps based on the user's live vitals.
+- **Nearest Hospital Routing** — instantly routes the user to the nearest capable hospital.
+- **Scannable Emergency Health Card** — shares a quick-access digital health card with critical info for first responders.
+
+### 6. 🫀 Interactive Digital Twin
+- **Clickable Organ Map** — visual map of brain, heart, lungs, liver, and kidneys.
+- **Live AI Risk Gauges** — real-time risk indicators for dehydration, stress, blood-pressure spikes, and diabetes.
+
+### 7. 👨‍👩‍👧 Family Guardian Dashboard
+- **Remote Monitoring** — family members can monitor elderly parents' health remotely.
+- **Missed-Dose Alerts** — automatic SMS alerts dispatched when a scheduled dose is missed.
+
+### 8. 📅 Health Time Machine
+- **140-Day Wellness Grid** — a GitHub-style contribution grid tracking daily wellness over time.
+- **Lifestyle Simulator** — projects future cardiovascular and metabolic outcomes based on current habits.
+
+---
 ## 🛠️ Tech Stack
 
 | Layer | Technology |
