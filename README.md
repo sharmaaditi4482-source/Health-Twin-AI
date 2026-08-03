@@ -11,7 +11,7 @@
 [![Clerk](https://img.shields.io/badge/Auth-Clerk-6C47FF?logo=clerk&logoColor=white)](https://clerk.com/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](#-license)
 
-**AI for Bharat Hackathon** · Track: *Rural Healthcare Access (Diagnostics & Telemedicine Tools)*
+ Track: *Healthcare Technology (Diagnostics & Telemedicine Tools)*
 
 [Features](#-key-features) · [Tech Stack](#️-tech-stack) · [Setup](#️-setup--installation) · [Roadmap](#-future-roadmap)
 
