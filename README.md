@@ -143,6 +143,4 @@ This project is licensed under the **MIT License**.
 
 <div align="center">
 
-Made with ❤️ for **AI for Bharat Hackathon**
-
 </div>
